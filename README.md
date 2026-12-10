@@ -55,12 +55,14 @@ require('jzz-midi-smf')(JZZ);
 //...
 ```
 
-##### TypeScript / ES6
+##### ES modules (Node.js)
 
-```ts
-import { JZZ } from 'jzz';
-import { SMF } from 'jzz-midi-smf';
-SMF(JZZ);
+These packages expose CommonJS exports, so use default imports in Node.js and call the SMF installer before using `JZZ.MIDI.SMF`.
+
+```js
+import JZZ from 'jzz';
+import installSMF from 'jzz-midi-smf';
+installSMF(JZZ);
 //...
 ```
 
